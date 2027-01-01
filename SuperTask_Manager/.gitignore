@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.sqlite*
+*.spec
+*.pyc
+*.[jJ][sS][oO][nN]
+*.json.*
+*.exe
